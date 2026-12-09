@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "title": { "en": "Luyanxin's DSH plugin market", "zh": "Luyanxin 的 DSH 插件市场" },
+  "description": {
+    "en": "A curated index of DeepSeek Harness bundles built in the default workspace.",
+    "zh": "收录在默认工作区中构建的 DeepSeek Harness 插件。"
+  },
+  "metadata": {
+    "categories": {
+      "knowledge": { "title": { "en": "Knowledge", "zh": "知识管理" } }
+    },
+    "labels": {
+      "featured": { "title": { "en": "Featured", "zh": "精选" } }
+    },
+    "sortKeys": {
+      "popularity": { "title": { "en": "Popularity", "zh": "热度" }, "order": "desc" }
+    }
+  },
+  "plugins": [
+    {
+      "name": "@local/dsh-knowledge-base",
+      "title": { "en": "Knowledge base", "zh": "知识库" },
+      "description": {
+        "en": "A visual, extensible local knowledge base for DeepSeek Harness: folders as categories, Markdown notes, uploads, local-file import, full-text search, plus kb_* agent tools.",
+        "zh": "可视化、可扩展的本地知识库：文件夹即分类、Markdown 笔记、上传与本地文件导入、全文搜索，以及 kb_* agent 工具。"
+      },
+      "icon": "plugins/dsh-knowledge-base/icon.svg",
+      "author": "luyanxin-668",
+      "homepage": "https://github.com/luyanxin-668/dsh-plugin-market",
+      "repository": {
+        "url": "https://github.com/luyanxin-668/dsh-plugin-market",
+        "directory": "plugins/dsh-knowledge-base"
+      },
+      "metadata": {
+        "category": "knowledge",
+        "keywords": ["knowledge base", "markdown", "notes", "search"],
+        "labels": ["featured"],
+        "sortKeys": { "popularity": 100 }
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796801124,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/luyanxin-668/dsh-plugin-market",
+            "commit": "8870afa737a44edaaa93e80f3358ef07858f5f7a",
+            "path": "plugins/dsh-knowledge-base"
+          },
+          "engines": { "dsh": ">=0.2.2-rc.1" }
+        }
+      ]
+    }
+  ]
+}
