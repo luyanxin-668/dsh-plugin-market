@@ -2,10 +2,10 @@
 
 一个 DeepSeek Harness 插件市场索引仓库。`index.json` 是符合 format 1 的市场索引，可在 DSH 的 Plugins → Discover 页添加索引地址后浏览、安装其中的插件。
 
-索引地址（raw 文件）：
+索引地址（GitHub Pages）：
 
 ```
-https://raw.githubusercontent.com/luyanxin-668/dsh-plugin-market/main/index.json
+https://luyanxin-668.github.io/dsh-plugin-market/index.json
 ```
 
 ## 插件列表
