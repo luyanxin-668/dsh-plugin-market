@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Knowledge base",
+    "description": "Maintain a local knowledge base visually: folders act as categories, with Markdown note editing, file uploads, local-file import, rename/move/delete and full-text search. The assistant gets kb_list / kb_search / kb_read / kb_write tools over the same files, which stay on disk as real files you can back up or open anywhere.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="kb-leaf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5cbf7d"/>
+      <stop offset="1" stop-color="#3d9d63"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="18" cy="29" rx="10" ry="3" fill="#b08968"/>
+  <path d="M18 29V13" stroke="#3d9d63" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M18 19.5c0-5.2-4-8-10.5-8 0 5.2 4 8 10.5 8Z" fill="url(#kb-leaf)"/>
+  <path d="M18 15c0-5.2 4-8 10.5-8 0 5.2-4 8-10.5 8Z" fill="#7cc98f"/>
+  <path d="M18 24.5c0-3.6-2.8-5.4-7.2-5.4 0 3.6 2.8 5.4 7.2 5.4Z" fill="#7cc98f" opacity="0.85"/>
+  <path d="M27.5 4.5l1.2 2.4 2.4 1.2-2.4 1.2-1.2 2.4-1.2-2.4-2.4-1.2 2.4-1.2 1.2-2.4Z" fill="#96dfd0"/>
+</svg>

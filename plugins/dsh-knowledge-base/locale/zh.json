@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "知识库",
+    "description": "可视化地维护一个本地知识库：文件夹即分类，支持新建和编辑 Markdown 笔记、上传文件、导入本地文件、重命名/移动/删除和全文搜索；同时向助手开放 kb_list / kb_search / kb_read / kb_write 工具，让 AI 也能查阅和整理同一知识库。所有内容都是本地真实文件，可随时备份或用其他工具打开。",
+    "detail": "docs/DETAIL.md"
+  }
+}
