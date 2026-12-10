@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Presales expert",
+    "description": "A generic presales advisor agent preset: one entry with role playbooks that switch visibly across the presales funnel, ending in a polished client-facing HTML proposal, plus an optional Dokki knowledge-base connection.",
+    "detail": "docs/DETAIL.md"
+  }
+}

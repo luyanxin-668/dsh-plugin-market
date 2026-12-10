@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "售前专家",
+    "description": "通用售前方案顾问 preset：一个入口、五个角色按售前阶段自动切换（角色卡可见），收尾输出美观的对客 HTML 方案书，预留 Dokki 知识库接入。",
+    "detail": "docs/DETAIL.md"
+  }
+}
