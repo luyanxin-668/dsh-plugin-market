@@ -7,7 +7,8 @@
   },
   "metadata": {
     "categories": {
-      "knowledge": { "title": { "en": "Knowledge", "zh": "知识管理" } }
+      "knowledge": { "title": { "en": "Knowledge", "zh": "知识管理" } },
+      "agents": { "title": { "en": "Agents", "zh": "智能体" } }
     },
     "labels": {
       "featured": { "title": { "en": "Featured", "zh": "精选" } }
@@ -17,6 +18,40 @@
     }
   },
   "plugins": [
+    {
+      "name": "@local/dsh-presales-expert",
+      "title": { "en": "Presales expert", "zh": "售前专家" },
+      "description": {
+        "en": "A generic presales advisor agent preset: one entry with role playbooks that switch visibly across the presales funnel, ending in a polished client-facing HTML proposal, plus an optional Dokki knowledge-base connection.",
+        "zh": "通用售前方案顾问 preset：一个入口、五个角色按售前阶段自动切换（角色卡可见），收尾输出美观的对客 HTML 方案书，预留 Dokki 知识库接入。"
+      },
+      "icon": "plugins/dsh-presales-expert/icon.svg",
+      "author": "luyanxin-668",
+      "homepage": "https://github.com/luyanxin-668/dsh-plugin-market",
+      "repository": {
+        "url": "https://github.com/luyanxin-668/dsh-plugin-market",
+        "directory": "plugins/dsh-presales-expert"
+      },
+      "metadata": {
+        "category": "agents",
+        "keywords": ["presales", "agent preset", "proposal", "solution"],
+        "labels": ["featured"],
+        "sortKeys": { "popularity": 80 }
+      },
+      "versions": [
+        {
+          "version": "1.3.0",
+          "publishTimestamp": 1796874050,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/luyanxin-668/dsh-plugin-market",
+            "commit": "5572d55152f12c1d85d1a5fcd75c5a07f03dd4f9",
+            "path": "plugins/dsh-presales-expert"
+          },
+          "engines": { "dsh": ">=0.2.2-rc.1" }
+        }
+      ]
+    },
     {
       "name": "@local/dsh-knowledge-base",
       "title": { "en": "Knowledge base", "zh": "知识库" },
