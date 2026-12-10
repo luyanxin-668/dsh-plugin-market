@@ -1,9 +1,9 @@
 {
   "format": 1,
-  "title": { "en": "Luyanxin's DSH plugin market", "zh": "Luyanxin 的 DSH 插件市场" },
+  "title": { "en": "Deep dive gadgets", "zh": "深潜百宝袋" },
   "description": {
-    "en": "A curated index of DeepSeek Harness bundles built in the default workspace.",
-    "zh": "收录在默认工作区中构建的 DeepSeek Harness 插件。"
+    "en": "A treasure pocket of DeepSeek Harness bundles forged in one diver's workspace.",
+    "zh": "一只潜水员的百宝袋：收录在工作区里打造的 DeepSeek Harness 插件。"
   },
   "metadata": {
     "categories": {
